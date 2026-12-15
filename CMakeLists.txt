@@ -13,11 +13,14 @@ project(FIL
 
 # Get helper scripts
 include(${CMAKE_CURRENT_SOURCE_DIR}/cmake/FetchOBCMake.cmake)
-fetch_ob_cmake("v0.4.1")
+fetch_ob_cmake("b063022f60b83e64faf186feca3f1b965c2be9be")
 
 # Initialize project according to standard rules
 include(OB/Project)
-ob_standard_project_setup()
+ob_standard_project_setup(
+    ORGANIZATION "oblivioncth"
+    DOMAIN_GITHUB
+)
 
 # Additional Project Variables
 set(TARGET_FP_VERSION_PREFIX 14.0.3)

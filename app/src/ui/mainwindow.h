@@ -125,8 +125,8 @@ private:
     static inline const QRegularExpression MENU_LR_HELP_KEY_REGEX = QRegularExpression(u"action_(?<launcher>.*?)Help"_s);
 
     // URLs
-    static inline const QUrl URL_CLIFP_GITHUB = QUrl(u"https://github.com/oblivioncth/CLIFp"_s);
-    static inline const QUrl URL_FIL_GITHUB =  QUrl(u"https://github.com/oblivioncth/FIL"_s);
+    static inline const QUrl URL_CLIFP_GITHUB = QUrl(u"" PROJECT_GITHUB_URL_CLIFP ""_s);
+    static inline const QUrl URL_FIL_GITHUB =  QUrl(u"" PROJECT_GITHUB_URL ""_s);
 
     // User Roles
     static inline const int USER_ROLE_TAG_ID = 0x200; // Value chosen arbitrarily (must be > 0x100)

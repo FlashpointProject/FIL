@@ -162,6 +162,8 @@ ob_add_cpp_vars(${APP_TARGET_NAME}
         VERSION_STR "\"${PROJECT_VERSION}\""
         TARGET_FP_VER_PFX_STR "\"${TARGET_FP_VERSION_PREFIX}\""
         BUNDLED_CLIFP_VERSION "\"${CLIFp_VERSION}\""
+        GITHUB_URL "\"${PROJECT_GITHUB_URL}\""
+        GITHUB_URL_CLIFP "\"https://${PROJECT_DOMAIN}.com/${PROJECT_ORGANIZATION}/CLIFp\""
 )
 
 # Set target exe details
