@@ -89,7 +89,7 @@ endif()
 
 include(OB/FetchQx)
 ob_fetch_qx(
-    REF "v0.7.1.1"
+    REF "e8c57fc08c8010ca532fa8a800b19ffd12f5228b"
     COMPONENTS
         ${FIL_QX_COMPONENTS}
 )
