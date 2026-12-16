@@ -167,16 +167,17 @@ ob_add_cpp_vars(${APP_TARGET_NAME}
 )
 
 # Set target exe details
+string(TIMESTAMP CURRENT_YEAR "%Y")
 if(CMAKE_SYSTEM_NAME STREQUAL Windows)
     include(OB/WinExecutableDetails)
     ob_set_win_executable_details(${APP_TARGET_NAME}
         ICON "res/app/FIL.ico"
         FILE_VER ${PROJECT_VERSION}
         PRODUCT_VER ${TARGET_FP_VERSION_PREFIX}
-        COMPANY_NAME "oblivioncth"
+        COMPANY_NAME "${PROJECT_ORGANIZATION}"
         FILE_DESC "Flashpoint Importer for Launchers"
         INTERNAL_NAME "FIL"
-        COPYRIGHT "Open Source @ 2021 oblivioncth"
+        COPYRIGHT "Open Source @ ${CURRENT_YEAR} oblivioncth"
         TRADEMARKS_ONE "All Rights Reserved"
         TRADEMARKS_TWO "GNU AGPL V3"
         ORIG_FILENAME "FIL.exe"

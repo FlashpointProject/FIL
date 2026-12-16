@@ -7,10 +7,10 @@ For Platforms, the importer is capable of importing each game/animation along wi
 
 Checkout **[Usage](#usage)** to get started.
 
-[![Dev Builds](https://github.com/oblivioncth/FIL/actions/workflows/build-project.yml/badge.svg?branch=dev)](https://github.com/oblivioncth/FIL/actions/workflows/build-project.yml)
+[![Dev Builds](https://github.com/FlashpointProject/FIL/actions/workflows/build-project.yml/badge.svg?branch=dev)](https://github.com/FlashpointProject/FIL/actions/workflows/build-project.yml)
 
 ## Function
-This utility makes use of its sister project [CLIFp (Command-line Interface for Flashpoint)](https://github.com/oblivioncth/CLIFp) to allow launchers to actually start and exit the games correctly. It is automatically deployed into your Flashpoint installation (updated if necessary) at the end of a successful import and the latest version of CLIFp will be included in each release of this utility so it is not generally something the end-user needs to concern themselves with.
+This utility makes use of its sister project [CLIFp (Command-line Interface for Flashpoint)](https://github.com/FlashpointProject/CLIFp) to allow launchers to actually start and exit the games correctly. It is automatically deployed into your Flashpoint installation (updated if necessary) at the end of a successful import and the latest version of CLIFp will be included in each release of this utility so it is not generally something the end-user needs to concern themselves with.
 
 Before making any changes to your collection, any datafiles that will be altered are automatically backed up (only one backup is maintained at once so any previous backup will be overwritten) and if any unrecoverable errors occur during the import any partial changes are reverted and the backups are restored; however, **it is strongly suggested that  you consider making a manual backup of your launcher's configuration to be safe.** No responsibility is held for the loss of data due to use of this tool.
 
@@ -43,7 +43,7 @@ Each release of this application targets a specific version series of Flashpoint
 
 Using a version of FIL that does not target the version of Flashpoint you wish to use it with is highly discouraged as some features may not work correctly or at all and in some cases the utility may fail to function entirely or even damage the Flashpoint install it is used with.
 
-The title of each [release](github.com/oblivioncth/FIL/releases) will indicate which version of Flashpoint it targets.
+The title of each [release](github.com/FlashpointProject/FIL/releases) will indicate which version of Flashpoint it targets.
 
 ## Launcher Specific Details
 See [LAUNCHER](doc/LAUNCHER.md)
@@ -76,8 +76,8 @@ For more details, see [USAGE](doc/USAGE.md)
 ### Dependencies
 - Qt6
 - [Qx](https://github.com/oblivioncth/Qx/)
-- [libfp](https://github.com/oblivioncth/libfp/)
-- [CLIFp](https://github.com/oblivioncth/CLIFp)
+- [libfp](https://github.com/FlashpointProject/libfp/)
+- [CLIFp](https://github.com/FlashpointProject/CLIFp)
 - [Neargye's Magic Enum](https://github.com/Neargye/magic_enum)
 - [OBCMake](https://github.com/oblivioncth/OBCmake)
 

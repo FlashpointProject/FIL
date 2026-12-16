@@ -18,8 +18,11 @@ fetch_ob_cmake("b063022f60b83e64faf186feca3f1b965c2be9be")
 # Initialize project according to standard rules
 include(OB/Project)
 ob_standard_project_setup(
-    ORGANIZATION "oblivioncth"
-    DOMAIN_GITHUB
+    ORGANIZATION "Flashpoint Archive"
+    DOMAIN "flashpointarchive"
+)
+ob_project_github_urls(
+    USER_ORG "FlashpointProject"
 )
 
 # Additional Project Variables
@@ -58,7 +61,7 @@ set(FIL_QT_OPTIONAL_COMPONENTS
 )
 
 if(CMAKE_SYSTEM_NAME STREQUAL Linux)
-     list(APPEND FIL_QT_COMPONENTS WaylandClient) # To enable wayland support
+    list(APPEND FIL_QT_COMPONENTS WaylandClient) # To enable wayland support
 endif()
 
 # Import Qt
@@ -144,4 +147,4 @@ endif()
 #====================== CPack ==============================
 
 include(OB/Packaging)
-ob_standard_project_package(VENDOR "oblivioncth")
+ob_standard_project_package(VENDOR "${PROJECT_ORGANIZATION}")

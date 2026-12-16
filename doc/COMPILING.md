@@ -6,7 +6,7 @@ Should work with MSVC, MINGW64, clang, and gcc.
 
 ```
 # Acquire source
-git clone https://github.com/oblivioncth/FIL
+git clone https://github.com/FlashpointProject/FIL
 
 # Configure (ninja optional, but recommended)
 cmake -S FIL -B build-FIL -G "Ninja Multi-config"

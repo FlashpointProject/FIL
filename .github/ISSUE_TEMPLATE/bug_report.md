@@ -8,7 +8,7 @@ assignees: oblivioncth
 ---
 
 ### STOP
-If this is a bug that actually pertains to CLIFp(the command-line tool paired with this importer) please use the issue tracker for [that repository](https://github.com/oblivioncth/CLIFp/issues) instead.
+If this is a bug that actually pertains to CLIFp(the command-line tool paired with this importer) please use the issue tracker for [that repository](https://github.com/FlashpointProject/CLIFp/issues) instead.
 
 ### When submitting a bug please use this template:
 **Describe the bug**
