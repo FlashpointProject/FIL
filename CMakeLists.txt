@@ -1,26 +1,32 @@
 #================= Project Setup ==========================
 
 # CMake
-cmake_minimum_required(VERSION 3.24.0...3.30.0)
+cmake_minimum_required(VERSION 3.24.0...3.31.0)
 
 # Project
 # NOTE: DON'T USE TRAILING ZEROS IN VERSIONS
 project(FIL
-    VERSION 0.8.4
+    VERSION 0.8.5
     LANGUAGES CXX
     DESCRIPTION "Flashpoint Importer for Launchers"
 )
 
 # Get helper scripts
 include(${CMAKE_CURRENT_SOURCE_DIR}/cmake/FetchOBCMake.cmake)
-fetch_ob_cmake("v0.4.1")
+fetch_ob_cmake("v0.4.3.1")
 
 # Initialize project according to standard rules
 include(OB/Project)
-ob_standard_project_setup()
+ob_standard_project_setup(
+    ORGANIZATION "Flashpoint Archive"
+    DOMAIN "flashpointarchive"
+)
+ob_project_github_urls(
+    USER_ORG "FlashpointProject"
+)
 
 # Additional Project Variables
-set(TARGET_FP_VERSION_PREFIX 14.0.3)
+set(TARGET_FP_VERSION_PREFIX 14.0) # ONLY EVER USE MAJOR.MINOR (ignore rest)
 
 # Configuration options
 # Handled by fetched libs, but set this here formally since they aren't part of the main project
@@ -55,7 +61,7 @@ set(FIL_QT_OPTIONAL_COMPONENTS
 )
 
 if(CMAKE_SYSTEM_NAME STREQUAL Linux)
-     list(APPEND FIL_QT_COMPONENTS WaylandClient) # To enable wayland support
+    list(APPEND FIL_QT_COMPONENTS WaylandClient) # To enable wayland support
 endif()
 
 # Import Qt
@@ -86,20 +92,20 @@ endif()
 
 include(OB/FetchQx)
 ob_fetch_qx(
-    REF "v0.7.1.1"
+    REF "v0.7.3"
     COMPONENTS
         ${FIL_QX_COMPONENTS}
 )
 
 # Fetch libfp (build and import from source)
 include(OB/Fetchlibfp)
-ob_fetch_libfp("v0.6.2.1")
+ob_fetch_libfp("v0.6.3")
 
 # Fetch CLIFp (build and import from source)
 include(OB/Utility)
 ob_cache_project_version(CLIFp)
 include(OB/FetchCLIFp)
-ob_fetch_clifp("v0.9.17")
+ob_fetch_clifp("v0.9.19.2")
 
 # TODO: The shared build of this is essentially useless as only the CLIFp executable
 # is deployed, which only works if it's statically linked. There isn't a simple way
@@ -141,4 +147,4 @@ endif()
 #====================== CPack ==============================
 
 include(OB/Packaging)
-ob_standard_project_package(VENDOR "oblivioncth")
+ob_standard_project_package(VENDOR "${PROJECT_ORGANIZATION}")

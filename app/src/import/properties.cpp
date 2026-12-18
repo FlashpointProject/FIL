@@ -1,6 +1,9 @@
 // Unit Include
 #include "properties.h"
 
+// Qt Includes
+#include <QTemporaryDir>
+
 // Qx Includes
 #include <qx/widgets/qx-common-widgets.h>
 
