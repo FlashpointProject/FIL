@@ -1,6 +1,9 @@
 // Unit Include
 #include "worker.h"
 
+// Qt Includes
+#include <QApplication>
+
 // Qx Includes
 #include <qx/core/qx-regularexpression.h>
 

@@ -3,6 +3,7 @@
 
 // Qt Includes
 #include <QImageWriter>
+#include <QTemporaryDir>
 
 // Qx Includes
 #include <qx/core/qx-progressgroup.h>
