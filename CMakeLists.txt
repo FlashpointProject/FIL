@@ -6,7 +6,7 @@ cmake_minimum_required(VERSION 3.24.0...3.31.0)
 # Project
 # NOTE: DON'T USE TRAILING ZEROS IN VERSIONS
 project(FIL
-    VERSION 0.8.5
+    VERSION 0.8.5.1
     LANGUAGES CXX
     DESCRIPTION "Flashpoint Importer for Launchers"
 )
@@ -26,7 +26,7 @@ ob_project_github_urls(
 )
 
 # Additional Project Variables
-set(TARGET_FP_VERSION_PREFIX 14.0) # ONLY EVER USE MAJOR.MINOR (ignore rest)
+set(TARGET_FP_VERSION_PREFIX 14.2) # ONLY EVER USE MAJOR.MINOR (ignore rest)
 
 # Configuration options
 # Handled by fetched libs, but set this here formally since they aren't part of the main project
@@ -99,13 +99,13 @@ ob_fetch_qx(
 
 # Fetch libfp (build and import from source)
 include(OB/Fetchlibfp)
-ob_fetch_libfp("v0.6.3")
+ob_fetch_libfp("v0.6.3.1")
 
 # Fetch CLIFp (build and import from source)
 include(OB/Utility)
 ob_cache_project_version(CLIFp)
 include(OB/FetchCLIFp)
-ob_fetch_clifp("v0.9.19.2")
+ob_fetch_clifp("v0.9.19.3")
 
 # TODO: The shared build of this is essentially useless as only the CLIFp executable
 # is deployed, which only works if it's statically linked. There isn't a simple way
